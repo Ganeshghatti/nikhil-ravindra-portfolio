@@ -49,3 +49,13 @@
 @media(max-width:700px){.award{gap:5px;padding:20px 0}.award .award-laurel{flex-basis:42px;width:42px;height:130px}.award .award-title{font-size:30px}.award .festival-label{font-size:12px}.contact-actions{width:100%;flex-direction:column}.contact-actions a{text-align:center;padding:18px 20px}.floating-contact{right:14px;bottom:14px;padding:11px 20px}.sivakumar-testimonial{margin-top:40px;padding-top:40px}footer{padding-bottom:90px}}
 
 .featured-commercial{width:100%;margin:0 0 65px}.featured-commercial .project-thumb{aspect-ratio:16/9}.featured-commercial .project-caption h3{font-size:clamp(26px,3.3vw,44px)}.featured-commercial .project-caption{padding-top:22px}.other-projects-heading{margin-bottom:30px}.other-projects-heading h2{font-size:clamp(28px,3vw,42px)}@media(max-width:700px){.featured-commercial{margin-bottom:45px}.featured-commercial .project-caption{align-items:flex-start;gap:12px}}
+
+/* Mobile fixes: pause button clear of the CTA, uncropped poster, unobtrusive WhatsApp button */
+.floating-contact{transition:opacity .25s,transform .25s}
+.floating-contact.is-hidden{opacity:0;pointer-events:none;transform:translateY(12px)}
+@media(max-width:700px){
+.hero-toggle{bottom:auto;top:16px;right:5.5%;padding:8px 14px;font-size:12px;background:#10151bb3;backdrop-filter:blur(6px)}
+.film-cinema{aspect-ratio:16/9}
+.film-cinema img{object-position:center}
+.floating-contact{right:12px;bottom:12px;padding:9px 16px;font-size:13px;opacity:.92}
+}

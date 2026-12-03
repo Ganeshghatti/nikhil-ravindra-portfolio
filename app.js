@@ -99,3 +99,4 @@ document.getElementById('gallery-prev').addEventListener('click',()=>stepGallery
 document.getElementById('gallery-next').addEventListener('click',()=>stepGallery(1));
 dialog.addEventListener('keydown',e=>{if(galleryKey&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();stepGallery(e.key==='ArrowLeft'?-1:1);}});
 observer.observe(hero);
+(()=>{const fab=document.querySelector('.floating-contact'),c=document.getElementById('contact');if(!fab||!c||!('IntersectionObserver'in window))return;new IntersectionObserver(([e])=>fab.classList.toggle('is-hidden',e.isIntersecting),{threshold:.2}).observe(c);})();
